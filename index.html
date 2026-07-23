@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="zh-Hant" class="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#002020",
+                    "on-secondary-fixed": "#320047",
+                    "surface": "#0d1515",
+                    "on-tertiary-container": "#716500",
+                    "secondary-fixed-dim": "#ecb2ff",
+                    "surface-bright": "#323b3b",
+                    "surface-container-lowest": "#071010",
+                    "error": "#ffb4ab",
+                    "on-secondary-container": "#480063",
+                    "secondary": "#ecb2ff",
+                    "on-secondary": "#520071",
+                    "on-background": "#dbe4e3",
+                    "primary-fixed": "#00fbfb",
+                    "outline-variant": "#3a4a49",
+                    "surface-variant": "#2e3636",
+                    "surface-container-high": "#232c2b",
+                    "tertiary": "#ffffff",
+                    "secondary-fixed": "#f8d8ff",
+                    "on-primary-fixed-variant": "#004f4f",
+                    "primary-fixed-dim": "#00dddd",
+                    "error-container": "#93000a",
+                    "surface-tint": "#00dddd",
+                    "tertiary-fixed": "#fce442",
+                    "surface-container-highest": "#2e3636",
+                    "inverse-on-surface": "#293232",
+                    "on-tertiary-fixed-variant": "#504700",
+                    "primary": "#ffffff",
+                    "tertiary-container": "#fce442",
+                    "primary-container": "#00fbfb",
+                    "on-error-container": "#ffdad6",
+                    "on-surface": "#dbe4e3",
+                    "inverse-surface": "#dbe4e3",
+                    "on-error": "#690005",
+                    "on-primary": "#003737",
+                    "outline": "#839493",
+                    "on-surface-variant": "#b9cac9",
+                    "tertiary-fixed-dim": "#dec723",
+                    "on-secondary-fixed-variant": "#74009f",
+                    "surface-container-low": "#151d1d",
+                    "on-primary-container": "#007070",
+                    "on-tertiary-fixed": "#201c00",
+                    "secondary-container": "#cf5cff",
+                    "background": "#0d1515",
+                    "inverse-primary": "#006a6a",
+                    "surface-dim": "#0d1515",
+                    "on-tertiary": "#383100",
+                    "surface-container": "#192121"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "base": "8px",
+                    "container-max": "1280px",
+                    "xl": "80px",
+                    "gutter": "24px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-white/10 shadow-[0_2px_10px_rgba(0,251,251,0.1)]">
+<div class="flex justify-between items-center px-gutter py-sm max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md font-extrabold text-primary-fixed">Eggy Party</div>
+<div class="hidden md:flex items-center gap-lg">
+<a href="#home" class="font-body-md text-body-md text-primary-fixed font-bold border-b-2 border-primary-fixed pb-1 cursor-pointer active:scale-95 transition-all">Home</a>
+<a href="#about" class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors hover:scale-105 cursor-pointer active:scale-95">About</a>
+<a href="#features" class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors hover:scale-105 cursor-pointer active:scale-95">Features</a>
+<a href="#gallery" class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors hover:scale-105 cursor-pointer active:scale-95">Gallery</a>
+<a href="#workshop" class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors hover:scale-105 cursor-pointer active:scale-95">Workshop</a>
+</div>
+<button class="btn-gradient px-md py-sm rounded-full text-on-primary font-bold hover:scale-105 active:scale-95 transition-transform duration-300">Play Now</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex flex-col items-center justify-center px-gutter text-center" id="home">
+
+<div class="relative z-10 max-w-4xl mx-auto">
+<h1 class="font-display-lg text-[64px] md:text-display-lg leading-tight mb-md animate-fade-in">
+                    歡迎來到 <span class="text-gradient">蛋仔派對!</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-2xl mx-auto">
+                    加入這場充滿驚喜與歡笑的競技冒險！在這裡，你將化身超萌蛋仔，在奇幻的賽道上翻滾衝刺，結交好友，並創造屬於你的獨特世界。
+                </p>
+<div class="flex flex-col md:flex-row gap-md justify-center items-center">
+<button class="btn-gradient px-xl py-md rounded-full text-on-primary text-headline-md font-bold hover:scale-110 active:scale-95 transition-all duration-300 shadow-[0_0_30px_rgba(0,251,251,0.4)]">
+                        立即開搞
+                    </button>
+<button class="glass-panel px-xl py-md rounded-full text-primary-fixed text-headline-md font-bold border-2 border-primary-fixed/30 hover:bg-primary-fixed/10 transition-all duration-300">
+                        了解更多
+                    </button>
+</div>
+</div>
+</section>
+<!-- Theme Intro -->
+<section class="py-xl px-gutter max-w-container-max mx-auto" id="about">
+<div class="flex flex-col lg:flex-row gap-xl items-center">
+<div class="lg:w-1/2">
+<div class="glass-panel p-md inline-flex items-center gap-sm rounded-full mb-md">
+<span class="material-symbols-outlined text-primary-fixed">explore</span>
+<span class="font-label-caps text-label-caps uppercase text-primary-fixed">Explore the World</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-md">進入奇幻的「蛋仔島」</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md leading-relaxed">
+                        「蛋仔島」是一個充滿活力與創意的巨型樂園。這裡不只有刺激的比賽，更有溫馨的社交氛圍。每一個角落都隱藏著意想不到的互動裝置，等待你與好友一起去發現。
+                    </p>
+<ul class="space-y-sm">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="text-on-surface">全天候開放的社交廣場</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="text-on-surface">多樣化的蛋仔裝扮系統</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="text-on-surface">與環境深度互動的物理引擎</span>
+</li>
+</ul>
+</div>
+<div class="lg:w-1/2 w-full">
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-r from-primary-fixed to-secondary-fixed rounded-xl blur-2xl opacity-20 group-hover:opacity-40 transition duration-500"></div>
+<div class="glass-panel overflow-hidden rounded-xl">
+<a href="https://www.eggyparty.com/" target="_blank" rel="noopener noreferrer" class="block overflow-hidden">
+<img class="w-full h-[400px] object-cover hover:scale-105 transition-transform duration-700" data-alt="A vibrant and bustling digital world called Eggy Island, filled with neon-colored amusement park rides, floating platforms, and giant egg-shaped characters interacting. The environment is rendered in a high-quality 3D cartoon style with soft glowing lights and a playful, energetic atmosphere. The color scheme is a mix of cyan, purple, and sunny yellow, emphasizing a futuristic gaming fun vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrv02p_Z0IkDzPVDvLPY4OZ33tW-IlwgwouLyTB-5NzTDTu0Nu7h9jTB9mXGtJI4pFXLYZo8vpxyFsim6g_nMI_A40OgeHAB5tBeSQEw6HMu-EusAKjLzq7PKRZJpuQezfiaFyPRPsm0Kxl2Xo2VI9Hyu5V1dKGfQAy79BqdDxYK-1eztkZc9CUk_OpcmdmLGwk90sA02UhBxLvuMt_XR-vCaSbZdrDyYSwoaImbc9beABVC4h_0ckFvgoQ4wlsNNa3nusu4MU2Fw">
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Highlights (Bento Grid) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto" id="features">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg mb-sm">派對亮點</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">體驗最純粹的快樂，就在蛋仔派對的每一個瞬間。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="glass-panel p-lg rounded-xl hover:translate-y-[-8px] transition-all duration-300 neon-glow">
+<div class="w-16 h-16 rounded-full bg-primary-fixed/20 flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary-fixed text-[32px]">celebration</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm text-primary-fixed">瘋狂派對遊戲</h3>
+<p class="text-on-surface-variant">上百種精心設計的關卡，從競速跑酷到生存對抗，每一局都是全新的挑戰與驚喜。</p>
+</div>
+<div class="glass-panel p-lg rounded-xl hover:translate-y-[-8px] transition-all duration-300 neon-glow">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed/20 flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-secondary-fixed text-[32px]">group</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm text-secondary-fixed">隨時隨地社交</h3>
+<p class="text-on-surface-variant">豐富的動作表情與即時語音，讓你輕鬆交友，與小夥伴一起組隊開黑，樂趣翻倍。</p>
+</div>
+<div class="glass-panel p-lg rounded-xl hover:translate-y-[-8px] transition-all duration-300 neon-glow">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed/20 flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-tertiary-fixed text-[32px]">touch_app</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-sm text-tertiary-fixed">極簡上手控制</h3>
+<p class="text-on-surface-variant">直覺的虛擬搖桿與按鍵設計，無論是遊戲新手還是老司機，都能快速享受翻滾的樂趣。</p>
+</div>
+</div>
+</section>
+<!-- Image Showcase -->
+<section class="py-xl bg-surface-container-lowest/50" id="gallery">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-xs">精彩圖集</h2>
+<p class="text-on-surface-variant">看看蛋仔們在島上的歡樂時光</p>
+</div>
+<div class="flex gap-sm">
+<button class="w-12 h-12 rounded-full glass-panel flex items-center justify-center hover:bg-primary-fixed/20 transition-all"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="w-12 h-12 rounded-full glass-panel flex items-center justify-center hover:bg-primary-fixed/20 transition-all"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="col-span-1 md:col-span-2 row-span-2 glass-panel rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A cinematic wide-angle shot of a multi-colored obstacle course in the sky. Small, round yellow egg characters are tumbling, jumping, and dodging spinning hammers. The lighting is bright and cheerful with long shadows, set against a vibrant blue and pink sunset sky. The style is 3D high-fidelity game graphics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGYW9gPtX5hIAkcOuLl_T2mtr6Z8ZdE2a1kiM0rchs0ElQSl4QQW934YX3KiXEKvpxdMEHGLACfoXytpi3LnS2pEOf1CUhvVLictakFvQpmZl0GHyAG1QjKCxmkQ1eDLmkOKoyvIFBvd2BNAFfXBxAEjcTCftWRqHSyNDD65Zd-fWGvEXXxWt2rJn5GD8hYDulp0fHdjwfY3j31F7y7KU1MhAGMqrSnAWgx0zTgWn14Rt0UMIpY1pg6gonUPXR-v0Jk32dNyBOhB4">
+</div>
+<div class="glass-panel rounded-xl overflow-hidden h-[240px] group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A close-up of several diverse Eggy characters customized with unique outfits like a robot suit, a dinosaur onesie, and a futuristic spacesuit. They are posing in a brightly lit social plaza with holographic advertisements in the background. The aesthetic is clean, sharp, and full of playful character details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkWjwjKgvxhJGVQJRNAofqRgniX6zJ1yBQBIOEbH5p8anSOHen7zxWKOOAEUQq6VWBvsV9Su9Op8XDfq9ZkK8miPKFvkdBexTNzA2zIHzv1AHbRaQ-fapVsUPHvdu3yoKTpTIzmqEoIo8q3HQaIHGbfW005GZR25kXBBgzIC_bBlE0_zjgxWYskWHskZdkTHMdJojFqShhKZiIo--aR1eTAoyLAiznuatcvKzZjT-AlOnXt7bD5R7hNzp8P2hBtPjjgqbbc1G1t3E">
+</div>
+<div class="glass-panel rounded-xl overflow-hidden h-[240px] group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A high-energy team match in an arena with neon grids on the floor. Teams of Eggy characters are pushing a giant soccer ball toward a glowing goal. Sparkles and visual effects are flying everywhere, creating a sense of dynamic action. The palette features intense neon cyans and magentas." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB4egNPI-s6xdpzHIzetyhFiMgwYesJaESEqQrR-VlVxHU9ntDhtMG_KiUK4rnhPNtlENyJFVgnKiq7VL_AboDk2xgoCwgf-h8sjzs2cJFUaOZruT-RwXOWvdIao-Y585yYSwwIemUgQGiR-r3D5BVfRDQ5q4uh9mVX4q7kmNu48DBvGYGv6kWwurlNS-SDcnzwyZ429Wcx5fo9RbyalQkCRaGjhz57_c5-OoatlzBINWX1WeOMGn1840lzr4Hm42pf8svir8cEt0">
+</div>
+<div class="col-span-1 md:col-span-2 glass-panel rounded-xl overflow-hidden h-[300px] group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A peaceful night scene on Eggy Island where characters are sitting on glowing benches near a digital pond. The reflection of a giant pixelated moon is visible in the water. Soft purple and blue lighting creates a cozy, relaxing atmosphere, showing the social side of the game." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4NP3-Mlk4qS1sO6EeY9nzHngNpB_ejKQuuq8Bg90SzC2JrLgJfv8Ft8g-7EEinhplsBvT-280aa5VRqMT4fC3D483hPtLUJROY0f_ZY2YgnQWtHQ09ife8DMNwilUuU46Wittm_5R6efnI6geGx2lScJID89dJzlxrhVnDTxoCJwO5W_QkKxeSUwtO3ipiSa0TqJCVKtYVDX07NEPQ2TiHM7nyOVe-hI_2Nqb-SQMmM21LyY-HNx8nW0NP6F_7sqTPvGBAShNLFQ">
+</div>
+</div>
+</div>
+</section>
+<!-- Creative Works (Eggy Workshop) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto overflow-hidden" id="workshop">
+<div class="glass-panel p-lg md:p-xl rounded-xl relative">
+<div class="absolute top-0 right-0 p-lg opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[120px]">architecture</span>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div>
+<h2 class="font-display-lg text-headline-lg mb-md">釋放你的創意靈魂</h2>
+<h3 class="text-gradient font-headline-md text-headline-md mb-md">蛋仔工坊 (Eggy Workshop)</h3>
+<p class="text-body-lg text-on-surface-variant mb-lg">
+                            在這裡，每個人都是造物主。使用我們強大且易上手的編輯工具，你可以從零開始打造屬於自己的派對地圖。無論是地獄級難度的跑酷，還是溫馨的解謎小鎮，都能在你的指尖誕生。
+                        </p>
+<div class="grid grid-cols-2 gap-md mb-lg">
+<div class="glass-panel p-md rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed mb-xs">build</span>
+<h4 class="font-bold mb-xs">零門檻工具</h4>
+<p class="text-sm text-on-surface-variant">簡單拖拽，快速成型</p>
+</div>
+<div class="glass-panel p-md rounded-lg">
+<span class="material-symbols-outlined text-secondary-fixed mb-xs">share</span>
+<h4 class="font-bold mb-xs">全服共享</h4>
+<p class="text-sm text-on-surface-variant">讓千萬玩家體驗你的作品</p>
+</div>
+</div>
+<button class="btn-gradient px-lg py-md rounded-full text-on-primary font-bold hover:scale-105 transition-all">開始創作</button>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="space-y-md">
+<div class="glass-panel overflow-hidden rounded-xl h-64 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A user-interface view of the Eggy Workshop editor. It shows a 3D grid with various colorful blocks, moving platforms, and interactive objects like speed boosts and fans being placed. The UI is clean and modern, with icons for different building categories. The scene is bright and professional, emphasizing creativity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASS_Rtyjfwn4yUbyCxHtDZCC_6NR_v8hLng2S638TFPJnOgFKoX7MohZiEMnWpcf5ccjxnABIJQJzU6sFDFifFhPJ-Xz0D3n6YrF_44B07XkAgsJxFvxvBHyNopAc09mqhvZB8n4I-fp8Wef4z7oSWhKLfHvf1T-VU61quwv-_eBZVNJHI58XIIlBXOK_XMoRmaLkRpSiztXkl4rxD9IxpV4Dm7-8TVG8qvOJq1hfU7wULlAcghztt13kEaBfq18vRkfj1UYr-koQ">
+<div class="absolute bottom-0 left-0 right-0 p-sm bg-black/60 backdrop-blur-md">
+<p class="text-xs font-bold">精選地圖：雲端漫步</p>
+</div>
+</div>
+<div class="glass-panel overflow-hidden rounded-xl h-48 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A collection of creative assets and 3D models available in the Eggy Workshop, such as neon candy canes, giant gears, and floating islands. The presentation is like a digital catalog with a sleek glassmorphic background, showcasing the variety of elements players can use to build." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0sqxDEMkQfXISCtHeULkDHm9l7mqMj59qEB4v37G01SmhY2-tJKzZ7_neXSPsGM27AoR9Vhtai3oJ859WNW6z6GDsVGMM9KhzIXEHFy9IHot3qVuWsPeP_vou-NZI4pm8wAFbRSwOVl1dcA0DIIWwPi3naHGk_iSNb87cIKu_U0YOCxR7eAHbM7X3Wgb9Y_QBiam9YhAAwNsE2kM6s7QD-3ubj32Vs-A_Q89jZtOW-vTuP6_5MOflBd2selZFOvgAjXjWfgneb0s">
+<div class="absolute bottom-0 left-0 right-0 p-sm bg-black/60 backdrop-blur-md">
+<p class="text-xs font-bold">創作工具：動態物件</p>
+</div>
+</div>
+</div>
+<div class="pt-12 space-y-md">
+<div class="glass-panel overflow-hidden rounded-xl h-48 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A vibrant screenshot of a fan-made map called 'Neon Circuit'. The map features complex layers of glowing glass paths and high-speed launchers. The design is artistic and innovative, demonstrating the deep customization possibilities of the game's editor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEK7Ee69GN-FFWpSEf1QPslNFUUjPLcsuMaAbz3z56IbJqTxIMlW4MpfHtFYQ3dfHwcoONY5XzlxHmi0TNp9eDbZbPNLkWx0EjS4wXgCAbVsYdFYtN2dtygejMUdz4DGWTAQq1q3N4LE2Q4F9MRrJP2ACy7XISNlw9IKAx6hYgWj96taKATo4gztxcAjzaLtto0DDBEIKLct0X6i2cmggVZ4s_w0To2qiXxZqzan19JSrGRlmeutPIvVfL1WXNt1rzDLLhlMeU-VE">
+<div class="absolute bottom-0 left-0 right-0 p-sm bg-black/60 backdrop-blur-md">
+<p class="text-xs font-bold">精選地圖：霓虹賽道</p>
+</div>
+</div>
+<div class="glass-panel overflow-hidden rounded-xl h-64 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An artistic render of the Eggy character standing proudly in a masterpiece map they created, which looks like a giant digital library in the clouds. Sunlight filters through large windows, creating a majestic atmosphere. This highlights the pride and achievement of creators." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcBR1r_zb24yOUSjZBVFfb1a90p3Ox_O35y9byOfMb_NFyXxxsihuaqpe_qHwRB7kHeRZYoBVUzrL-x6ahq57MFE7Gy_f9_pzm22JaYa7rocUGQthXugNGCYXyJtImegWOFuXMA3AXQfoT0YOHMGpctxm4cxm1Vnm7or2Im1HqCERlrTEe4a3AJPDjXuuQQGucG5JrY9MoH4_QeUW76TxEmItP7sF8iMIBwC1vzIU8ikSy-3VPiU-iCisyj8UvrbnPz660A5LOThQ">
+<div class="absolute bottom-0 left-0 right-0 p-sm bg-black/60 backdrop-blur-md">
+<p class="text-xs font-bold">創作者：阿蛋大師</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Final Section -->
+<section class="py-xl px-gutter text-center">
+<div class="max-w-2xl mx-auto glass-panel p-xl rounded-xl border-primary-fixed/20 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/10 to-secondary-fixed/10 opacity-50"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg mb-md">準備好加入派對了嗎？</h2>
+<p class="text-on-surface-variant mb-lg">數百萬玩家已經在蛋仔島等你。立即下載，開啟你的翻滾人生！</p>
+<div class="flex flex-wrap justify-center gap-md">
+<button class="flex items-center gap-sm bg-white text-black px-lg py-md rounded-xl hover:scale-105 transition-all">
+<span class="material-symbols-outlined" data-original-icon="apple">circle</span>
+<div class="text-left">
+<p class="text-[10px] leading-none uppercase">Download on</p>
+<p class="text-lg font-bold leading-none">App Store</p>
+</div>
+</button>
+<button class="flex items-center gap-sm bg-white text-black px-lg py-md rounded-xl hover:scale-105 transition-all">
+<span class="material-symbols-outlined">play_arrow</span>
+<div class="text-left">
+<p class="text-[10px] leading-none uppercase">Get it on</p>
+<p class="text-lg font-bold leading-none">Google Play</p>
+</div>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-lg border-t border-white/5 bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter gap-md max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md text-primary-fixed">Eggy Party</div>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">Community Guidelines</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">Support</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant">
+                © 2024 Eggy Party. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple intersection observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .glass-panel').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body></html>
